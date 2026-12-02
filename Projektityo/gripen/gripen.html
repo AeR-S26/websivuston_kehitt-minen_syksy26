@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="gripen.css" />
   </head>
   <body>
-  <nav class="navbar navbar-expand-lg">
+    <nav class="navbar navbar-expand-lg">
       <div class="container-fluid">
         <button
           class="navbar-toggler"
@@ -29,10 +29,12 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav">
             <li class="nav-item">
-               <a class="nav-link" href="../index.html">Home</a>
+              <a class="nav-link" href="../index.html">Home</a>
             </li>
             <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="gripen.html">Gripen</a>
+              <a class="nav-link active" aria-current="page" href="gripen.html"
+                >Gripen</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="../su57/su57.html">SU-57</a>
@@ -45,12 +47,93 @@
       </div>
     </nav>
 
-
     <header>
-      <h1>Saab JAS 39E Gripen</h1>
+      <h1>Saab JAS 39 Gripen E</h1>
     </header>
 
     <p>Welcome here I will show you information about the Saab JAS39 Gripen!</p>
+
+        <div id="carouselExampleCaptions" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/images/gripen-e_2001.jpg" class="d-block w-100" alt="Gripen E" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Technical specifications of Saab JAS 39 Gripen E</h5>
+            <p>Seats 1, Overall length 15,2 meters, Width 8,6 meters, Maximum take-off weight 16500kg
+              Maximum thrust 98kN, Air-to-Air refuesling capability, Maximum speed 2,2 Mach, Service ceiling 15 000 meters, Range 3 200 km</p>
+            </p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets/images/gripen-e-1521.jpg" class="d-block w-100" alt="Gripen E" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Weapon systems of Saab JAS 39 Gripen E</h5>
+            <p>Saab JAS 39 Gripen E is equipped with a variety of weapon systems, including 27mm Mauser BK-27 (Akan m/85) with automatic radar-guided aiming capability. MBDA Meteor air-to-air missiles up to seven,
+              AIM-120 AMRAAM air-to-air missiles up to four, and various precision-guided bombs like the B61 and BLU-109. Air-to-ground capabilities are also integrated like SPICE 250/1000, JDAM / JDAM-ER. 
+            Unguided bombs & rockets like Mk 82/83/84 general purpose bombs. Stand-off missiles like KEPD 350 stand-off cruise missiles and Anti-ship missiles like RBS-15 family</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets/images/gripen-e_2537.jpg" class="d-block w-100" alt="Gripen E" />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Targeting and Electronic Warfare capabilities of Saab JAS 39 Gripen E</h5>
+            <p>Radar and tracking is handeled with Leonardo Raven ES-05 AESA radar (with a 100-degree fiels of view) and Infrared search and track (IRST) system. 
+              Electronic warframe is handeled with Integrated 360-degree electronic warfare suite and optional Electronic Attack Jammer pod. 
+            </p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <section class="container my-5">
+      <h2 class="text-light mb-3">Saab JAS 39 Gripen E Action</h2>
+      <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary shadow">
+        <video controls autoplay muted loop plausinline poster="assets/images/gripen-e_2001.jpg">
+          <source src="assets/videos/GripenE.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
