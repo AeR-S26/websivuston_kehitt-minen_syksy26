@@ -1,0 +1,38 @@
+.header {
+    Background-color: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+}
+
+body {
+    background-color: #111010;
+}
+
+.navbar {
+    background-color: #948c8c;
+    padding: 10px;
+}
+
+.navbar nav-link {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.navbar ,nav-link:hover,
+.navbar .nav-link.active {
+    color: #1e877b;
+}
+
+p {
+    color: #948c8c;
+    padding: 10px;
+    margin: 10px;
+}
+
+h1 {
+    font-size: 2em;
+    color: #948c8c;
+    padding: 10px;
+    margin: 10px;
+}

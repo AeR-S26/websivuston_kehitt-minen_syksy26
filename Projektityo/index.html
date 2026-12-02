@@ -1,11 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fighter Jets</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My favourite fighter Jets</h1>
+    </header>
+
+    <p>Welcome here i show 3 of my favorite fighter jets!</p>
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gripen/gripen.html">Gripen</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="su57/su57.html">SU-57</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="typhoon/typhoon.html">Typhoon</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section>
+      <h2 class="mb-4">Featured Aircraft</h2>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div calss="col">
+          <div class="card h-100 bg-dark text-light border-secondary">
+            <img src="./assets/images/gripen-e_.jpg" class="card-img-top" alt="Gripen-e" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title"> Saab JAS 39E Gripen</h5>
+              <p class="card-text text-light opacity-75">
+                The Saab JAS 39E Gripen is a single-engine, multirole fighter aircraft developed by the Swedish aerospace company Saab. It is an advanced version of the original Gripen design, featuring improved avionics, increased payload capacity, and enhanced performance capabilities. The Gripen E is designed for air-to-air combat, air-to-ground strikes, and reconnaissance missions. It incorporates state-of-the-art technology, including advanced radar systems, electronic warfare capabilities, and a modern cockpit interface. The aircraft is known for its agility, speed, and versatility, making it a formidable asset in modern air forces around the world.
+              </p>
+              <a href="gripen/gripen.html" class="btn btn-primary mt-auto">Read more</a>
+            </div>
+          </div>
+        </div>
+
+      <div class="col">
+        <div class="card h-100 bg-dark text-light border-secondary">
+          <img src="./assets/images/SU-57.jpg" class="card-img-top" alt="SU-57" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sukhoi SU-57</h5>
+            <p class="card-text text-light opacity-75">
+              The Sukhoi SU-57 is a fifth-generation, multirole fighter aircraft developed by the Russian aerospace company Sukhoi. It is designed to perform air superiority and ground attack missions, incorporating advanced stealth technology, supercruise capability, and advanced avionics. The SU-57 features a sleek design with internal weapon bays to reduce radar cross-section, making it less detectable by enemy radar systems. It is equipped with advanced sensors, including an active electronically scanned array (AESA) radar, and can carry a variety of air-to-air and air-to-ground weapons. The aircraft is intended to enhance Russia's air combat capabilities and compete with other fifth-generation fighters on the global stage. </p>
+            <a href="su57/su57.html" class="btn btn-primary mt-auto">Read more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 bg-dark text-light border-secondary">
+          <img src="./assets/images/typhoon.jpg" class="card-img-top" alt="Typhoon" />
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Eurofighter Typhoon</h5>
+            <p class="card-text text-light opacity-75">
+              The Eurofighter Typhoon is a twin-engine, multirole fighter aircraft developed by a consortium of European nations. It is designed for air superiority and ground attack missions, incorporating advanced avionics, radar systems, and weapon capabilities. The Typhoon features a sleek design to reduce radar cross-section, making it less detectable by enemy radar systems. It is equipped with advanced sensors, including an active electronically scanned array (AESA) radar, and can carry a variety of air-to-air and air-to-ground weapons. The aircraft is intended to enhance the air combat capabilities of its operator nations and compete with modern fifth-generation fighters on the global stage.
+            </p>
+            <a href="typhoon/typhoon.html" class="btn btn-primary mt-auto">Read more</a>
+          </div>
+        </div>
+      </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
