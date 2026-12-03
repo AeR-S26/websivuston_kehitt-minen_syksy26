@@ -1,3 +1,3 @@
 Projektityö tehtävä
 
-Tällä verkkosivustolla esittelen omasta mielestäni top 3 hävittäjää
+Tällä verkkosivustolla esittelen kolme konetta jotka ovat minusta mielen kiintoisia.
