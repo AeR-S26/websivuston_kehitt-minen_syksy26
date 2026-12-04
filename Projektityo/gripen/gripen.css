@@ -5,12 +5,12 @@
 }
 
 body {
-    background-color: #242c30;
+    background-color: #121C19;
 }
 
 .intro-box {
-    background-color: rgba(15, 23, 42, 0.78);
-    border-left: 4px solid #fbbf24;
+    background-color: #1B2925;
+    border-left: 4px solid #fbbf24 !important;
 }
 
 .intro-box p {
@@ -19,21 +19,21 @@ body {
 }
 
 .navbar {
-    background-color: #4697ce;
+    background-color: #234E70;
     padding: 10px;
 }
 
 .navbar .nav-link {
-    color: #5d5e59;
+    color: #fbbf24;
     text-decoration: none;
     margin-right: 10px;
 }
 
-.navbar nav-link:hover {
+.navbar .nav-link:hover {
     color: #1e877b;
 }
 .navbar .nav-link.active {
-    color: #080808;
+    color: #f0e8e8;
     font-weight: 700;
 }
 
@@ -83,9 +83,17 @@ h2 {
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
+.card .text-info,
+    .card h3,
+    .card h5,
+    .card-header {
+        color: #fbbf24 !important;
+    }
+
+
 .card:hover {
     transform: scale(1.05);
-    border-color: #090e11;
+    border-color: #fbbf24 !important;
 }
 
 @media (max-width: 768px) {
@@ -100,7 +108,7 @@ h2 {
     }
 
     .carousel-caption {
-        display: block;
+        display: block !important;
         position: static;
         background: rgba(15, 23, 42, 0.92);
         border-radius: 0 0 12px 12px;
